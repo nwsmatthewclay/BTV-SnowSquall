@@ -1,0 +1,29 @@
+{
+  "status": "degraded",
+  "checked_utc": "2026-12-05T01:13:45.511103+00:00",
+  "last_scan_time_utc": "2026-12-05T01:00:47.499000+00:00",
+  "output_scan_time_utc": "2026-12-05T01:00:47.499000+00:00",
+  "age_minutes": 12.97,
+  "source_file": "KCXX20261205_010047_V06",
+  "object_count": 1,
+  "probability_status": "research_scored",
+  "checks": {
+    "state_present": true,
+    "scan_timestamp_present": true,
+    "geojson_contract": true,
+    "object_count_matches": true,
+    "probability_disabled": true,
+    "scan_timestamp_coherent": true,
+    "object_timestamps_coherent": true,
+    "fresh_within_threshold": true,
+    "environment_complete": false
+  },
+  "environment": {
+    "ready_objects": 0,
+    "not_ready_objects": 1,
+    "reasons": {
+      "environment_stale": 1
+    },
+    "max_age_minutes": 90.0
+  }
+}
