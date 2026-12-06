@@ -1,6 +1,5 @@
 {
   "processed_sources": [
-    "KTYX20261203_192310_V06",
     "KTYX20261203_193004_V06",
     "KTYX20261203_193652_V06",
     "KTYX20261203_194353_V06",
@@ -499,32 +498,23 @@
     "KTYX20261206_142859_V06",
     "KTYX20261206_143559_V06",
     "KTYX20261206_144259_V06",
-    "KTYX20261206_144958_V06"
+    "KTYX20261206_144958_V06",
+    "KTYX20261206_145658_V06"
   ],
   "radar_site": "KTYX",
-  "last_scan_time_utc": "2026-12-06T14:49:58.884000Z",
-  "last_source": "KTYX20261206_144958_V06",
-  "last_object_count": 3,
+  "last_scan_time_utc": "2026-12-06T14:56:58.840000Z",
+  "last_source": "KTYX20261206_145658_V06",
+  "last_object_count": 1,
   "object_positions": {
-    "6551": {
-      "timestamp": "2026-12-06T14:49:58.884000Z",
-      "lat": 43.696613431670066,
-      "lon": -75.59541739557471
-    },
-    "6553": {
-      "timestamp": "2026-12-06T14:49:58.884000Z",
-      "lat": 43.76493202941633,
-      "lon": -75.15853492722277
-    },
-    "6552": {
-      "timestamp": "2026-12-06T14:49:58.884000Z",
-      "lat": 44.01156652515791,
-      "lon": -75.26735163302982
+    "6554": {
+      "timestamp": "2026-12-06T14:56:58.840000Z",
+      "lat": 43.697515385140015,
+      "lon": -75.59914776574183
     }
   },
-  "updated_utc": "2026-12-06T15:00:34.584037Z",
+  "updated_utc": "2026-12-06T15:04:27.259592Z",
   "tracker": {
-    "next_id": 6554,
+    "next_id": 6555,
     "tracks": {
       "6551": {
         "object_id": 6551,
@@ -537,7 +527,7 @@
         "velocity_column": 1.1319931736709639,
         "area_km2": 5.0,
         "max_reflectivity_dbz": 20.951528549194336,
-        "missed_scans": 0,
+        "missed_scans": 1,
         "history": [
           {
             "timestamp": "2026-12-06T14:28:59.925000Z",
@@ -576,7 +566,7 @@
         "velocity_column": 1.844907226141801,
         "area_km2": 6.0,
         "max_reflectivity_dbz": 28.379840850830078,
-        "missed_scans": 0,
+        "missed_scans": 1,
         "history": [
           {
             "timestamp": "2026-12-06T14:35:59.669000Z",
@@ -609,7 +599,7 @@
         "velocity_column": 3.7182518495919457,
         "area_km2": 8.0,
         "max_reflectivity_dbz": 20.994945526123047,
-        "missed_scans": 0,
+        "missed_scans": 1,
         "history": [
           {
             "timestamp": "2026-12-06T14:49:58.884000Z",
@@ -623,6 +613,33 @@
           221.0,
           182.0,
           223.0
+        ]
+      },
+      "6554": {
+        "object_id": 6554,
+        "first_time": "2026-12-06T14:56:58.840000+00:00",
+        "last_time": "2026-12-06T14:56:58.840000+00:00",
+        "row": 173.5,
+        "column": 186.5,
+        "age_scans": 1,
+        "velocity_row": 0.0,
+        "velocity_column": 0.0,
+        "area_km2": 4.0,
+        "max_reflectivity_dbz": 19.582481384277344,
+        "missed_scans": 0,
+        "history": [
+          {
+            "timestamp": "2026-12-06T14:56:58.840000Z",
+            "row": 173.5,
+            "column": 186.5,
+            "age_scans": 1
+          }
+        ],
+        "bbox": [
+          173.0,
+          186.0,
+          174.0,
+          187.0
         ]
       }
     }
@@ -98576,6 +98593,23 @@
       "scan_has_base_velocity": true,
       "detected_object_count": 3,
       "area_km2": 8.0
+    },
+    "6554": {
+      "timestamp": "2026-12-06T14:56:58.840000Z",
+      "max_reflectivity_dbz": 19.582481384277344,
+      "mean_reflectivity_dbz": 16.78394627571106,
+      "base_reflectivity_mean_dbz": -2.7389688583996508,
+      "base_reflectivity_max_dbz": 26.525651931762695,
+      "base_reflectivity_p90_dbz": 4.436588811874388,
+      "base_reflectivity_valid_fraction": 0.10782606026657254,
+      "base_velocity_mean_kt": 0.06584657241798665,
+      "base_velocity_std_kt": 9.1280496919171,
+      "base_velocity_p90_abs_kt": 18.650658053398512,
+      "base_velocity_valid_fraction": 0.0515803285732921,
+      "scan_has_reflectivity": true,
+      "scan_has_base_velocity": true,
+      "detected_object_count": 1,
+      "area_km2": 4.0
     }
   },
   "environment_history": {
@@ -1125934,6 +1125968,69 @@
             "lapse_rate_0_7_5km_c_km": 6.329780501852985,
             "thetae_delta_0_2km_k": 2.9149602977730638,
             "wet_bulb_0_3km_c": -3.8174609709548495,
+            "wetbulb_2m_c": 5.0658363248138585,
+            "freezing_level_m": 659.0929917370362,
+            "moisture_factor": 2.459264592960861,
+            "instability_factor": 0.27125992555673406,
+            "wind_factor": 0.9681411730934096,
+            "snow_temperature_pass": false,
+            "cloud_layer_depth_m": 1912.0511975773272,
+            "cloud_layer_rh_pct": 96.89215824638565,
+            "cloud_layer_mean_wind_ms": 8.854422863701714,
+            "cloud_layer_shear_ms": 7.192476287220913,
+            "cloud_layer_mean_wind_kt": 17.211621113445442,
+            "cloud_layer_shear_kt": 13.981055414754982
+          }
+        }
+      }
+    ],
+    "6554": [
+      {
+        "timestamp": "2026-12-06T14:56:58.840000Z",
+        "track_id": "6554",
+        "environment": {
+          "source": "RAP",
+          "source_valid_time_utc": "2026-12-06T14:00:00Z",
+          "age_minutes": 56.98066666666667,
+          "fields": {
+            "visibility_m": 6800.0,
+            "gust_ms": 8.035848617553711,
+            "surface_temperature_k": 279.50701904296875,
+            "cape_jkg": 50.0,
+            "cin_jkg": 0.409454345703125,
+            "pwat_mm": 15.15420913696289,
+            "mlcape_jkg": 30.0,
+            "mlcin_jkg": 0.358734130859375,
+            "mucape_jkg": 50.0,
+            "mucin_jkg": -0.14935302734375,
+            "srh01_m2s2": 6.202545166015625,
+            "srh03_m2s2": 88.06903839111328,
+            "shear_u_0_6km_ms": 11.056305557153223,
+            "shear_v_0_6km_ms": 4.939623877505619,
+            "u10_ms": -0.21312332153320312,
+            "v10_ms": 6.97111701965332,
+            "temperature_2m_k": 279.50701904296875,
+            "dewpoint_2m_k": 276.8125,
+            "rh_2m_pct": 84.8501205444336,
+            "surface_pressure_pa": 99991.03125,
+            "snsq": 0.0,
+            "snsq_status": "profile_missing",
+            "lcl_m": 314.69203998968334,
+            "lfc_m": 314.69203998968334,
+            "el_m": 1611.440056843742,
+            "dcape_jkg": -350.55459270852424,
+            "shear_0_1km_kt": 6.155879740699131,
+            "shear_0_3km_kt": 15.65121434997316,
+            "shear_0_6km_kt": 23.539128251875766,
+            "shear_0_6km_ms": 12.109573758987592,
+            "wind_0_1km_kt": 15.605571882252955,
+            "wind_0_3km_kt": 19.40776079728604,
+            "mean_rh_0_2km_pct": 96.88896889441291,
+            "mean_wind_0_2km_ms": 8.713270557840687,
+            "lapse_rate_0_3km_c_km": 5.35485736936289,
+            "lapse_rate_0_7_5km_c_km": 6.329780501852985,
+            "thetae_delta_0_2km_k": 2.9149602977730638,
+            "wet_bulb_0_3km_c": -3.817460970954853,
             "wetbulb_2m_c": 5.0658363248138585,
             "freezing_level_m": 659.0929917370362,
             "moisture_factor": 2.459264592960861,
