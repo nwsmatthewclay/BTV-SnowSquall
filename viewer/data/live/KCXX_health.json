@@ -1,11 +1,11 @@
 {
-  "status": "degraded",
-  "checked_utc": "2026-12-06T15:52:15.135588+00:00",
-  "last_scan_time_utc": "2026-12-06T15:38:59.329000+00:00",
-  "output_scan_time_utc": "2026-12-06T15:38:59.329000+00:00",
-  "age_minutes": 13.26,
-  "source_file": "KCXX20261206_153859_V06",
-  "object_count": 2,
+  "status": "healthy",
+  "checked_utc": "2026-12-06T15:57:01.941740+00:00",
+  "last_scan_time_utc": "2026-12-06T15:45:51.252000+00:00",
+  "output_scan_time_utc": "2026-12-06T15:45:51.252000+00:00",
+  "age_minutes": 11.18,
+  "source_file": "KCXX20261206_154551_V06",
+  "object_count": 1,
   "probability_status": "research_scored",
   "checks": {
     "state_present": true,
@@ -16,14 +16,12 @@
     "scan_timestamp_coherent": true,
     "object_timestamps_coherent": true,
     "fresh_within_threshold": true,
-    "environment_complete": false
+    "environment_complete": true
   },
   "environment": {
-    "ready_objects": 0,
-    "not_ready_objects": 2,
-    "reasons": {
-      "environment_stale": 2
-    },
+    "ready_objects": 1,
+    "not_ready_objects": 0,
+    "reasons": {},
     "max_age_minutes": 90.0
   }
 }
