@@ -1,0 +1,293 @@
+{
+  "site": "KCXX",
+  "updated_utc": "2026-12-26T10:27:58.748737+00:00",
+  "mode": "live_shadow_research",
+  "operational_release_status": "candidate_only_not_operational",
+  "model_info": {
+    "15": {
+      "model_present": true,
+      "model_version": "candidate_soft_vote_ensemble_v1",
+      "operational_release_status": "candidate_only",
+      "training_contract_status": null,
+      "candidate_mode": null,
+      "predictor_count": 72,
+      "calibrator_present": true,
+      "probability_calibration_status": "artifact_calibrator_loaded",
+      "model_family": [
+        "HistGradientBoostingClassifier",
+        "RandomForestClassifier",
+        "ExtraTreesClassifier"
+      ],
+      "selected_artifact": "candidate_ensemble_expansion_15m",
+      "bundle_family": "candidate_soft_vote_ensemble"
+    },
+    "30": {
+      "model_present": true,
+      "model_version": "candidate_soft_vote_ensemble_v1",
+      "operational_release_status": "candidate_only",
+      "training_contract_status": null,
+      "candidate_mode": null,
+      "predictor_count": 72,
+      "calibrator_present": true,
+      "probability_calibration_status": "artifact_calibrator_loaded",
+      "model_family": [
+        "HistGradientBoostingClassifier",
+        "RandomForestClassifier",
+        "ExtraTreesClassifier"
+      ],
+      "selected_artifact": "candidate_ensemble_expansion_30m",
+      "bundle_family": "candidate_soft_vote_ensemble"
+    },
+    "45": {
+      "model_present": true,
+      "model_version": "candidate_soft_vote_ensemble_v1",
+      "operational_release_status": "candidate_only",
+      "training_contract_status": null,
+      "candidate_mode": null,
+      "predictor_count": 72,
+      "calibrator_present": true,
+      "probability_calibration_status": "artifact_calibrator_loaded",
+      "model_family": [
+        "HistGradientBoostingClassifier",
+        "RandomForestClassifier",
+        "ExtraTreesClassifier"
+      ],
+      "selected_artifact": "candidate_ensemble_expansion_45m",
+      "bundle_family": "candidate_soft_vote_ensemble"
+    },
+    "60": {
+      "model_present": true,
+      "model_version": "candidate_soft_vote_ensemble_v1",
+      "operational_release_status": "candidate_only",
+      "training_contract_status": null,
+      "candidate_mode": null,
+      "predictor_count": 72,
+      "calibrator_present": true,
+      "probability_calibration_status": "artifact_calibrator_loaded",
+      "model_family": [
+        "HistGradientBoostingClassifier",
+        "RandomForestClassifier",
+        "ExtraTreesClassifier"
+      ],
+      "selected_artifact": "candidate_ensemble_expansion_60m",
+      "bundle_family": "candidate_soft_vote_ensemble"
+    }
+  },
+  "current_object_count": 1,
+  "scored_object_count": 1,
+  "records": [
+    {
+      "radar_site": "KCXX",
+      "track_id": "6113",
+      "object_id": "2612266113",
+      "timestamp": "2026-12-26T10:14:12.515000Z",
+      "track_first_scan_utc": "2026-12-26T03:55:43.841000+00:00",
+      "track_age_min": 378.4779,
+      "track_scan_count": 52,
+      "max_reflectivity_dbz": 44.80662155151367,
+      "data_quality": "good",
+      "environment_snapshot": {
+        "snsq": 0.0,
+        "cape_jkg": 180.0,
+        "sbcape_jkg": 180.0,
+        "mlcape_jkg": 110.0,
+        "mucape_jkg": 170.0,
+        "cin_jkg": -1.23138427734375,
+        "sbcin_jkg": -1.23138427734375,
+        "mlcin_jkg": -0.98345947265625,
+        "mucin_jkg": -0.0665283203125,
+        "dcape_jkg": 60.69840731574059,
+        "pwat_mm": 8.706778526306152,
+        "mean_rh_0_2km_pct": 87.30360887097166,
+        "rh_0_2km_pct": 87.30360887097166,
+        "thetae_delta_0_2km_k": -3.4229097940474844,
+        "mean_wind_0_2km_ms": 4.338941568510998,
+        "wind_0_1km_kt": 8.686075594779561,
+        "wind_0_3km_kt": 8.475952245946571,
+        "srh01_m2s2": -3.3333778381347656,
+        "srh03_m2s2": 11.71630859375,
+        "shear_0_1km_kt": 0.32236524127834826,
+        "shear_0_3km_kt": 7.194945206792836,
+        "shear_0_6km_kt": 57.344461518049236,
+        "shear_0_6km_ms": 29.500539654305452,
+        "wetbulb_2m_c": 2.5481636963313576,
+        "wet_bulb_0_3km_c": -9.282534682626542,
+        "lcl_m": 472.83789474306417,
+        "lfc_m": 638.1621833170302,
+        "el_m": 4312.998429269578,
+        "lapse_rate_0_3km_c_km": 8.076682382490057,
+        "lapse_rate_0_7_5km_c_km": 6.7786798136345014,
+        "freezing_level_m": 402.3406059320536,
+        "temperature_2m_k": 277.3307189941406,
+        "dewpoint_2m_k": 273.5808410644531,
+        "rh_2m_pct": 77.90266418457031
+      },
+      "environment_forecast_30min_snapshot": {
+        "visibility_m": 23600.0,
+        "gust_ms": 6.945858001708984,
+        "surface_temperature_k": 277.1880798339844,
+        "cape_jkg": 70.0,
+        "cin_jkg": -0.299224853515625,
+        "pwat_mm": 8.320272445678711,
+        "mlcape_jkg": 40.0,
+        "mlcin_jkg": -0.486236572265625,
+        "mucape_jkg": 60.0,
+        "mucin_jkg": -0.443115234375,
+        "srh01_m2s2": 9.541015625,
+        "srh03_m2s2": 4.59991455078125,
+        "shear_u_0_6km_ms": 15.602761937454199,
+        "shear_v_0_6km_ms": 32.29365316661786,
+        "u10_ms": -5.844596862792969,
+        "v10_ms": -1.721426010131836,
+        "temperature_2m_k": 277.1880798339844,
+        "dewpoint_2m_k": 272.3996887207031,
+        "rh_2m_pct": 71.7664794921875,
+        "surface_pressure_pa": 99091.0234375,
+        "snsq": 0.0,
+        "snsq_status": "profile_missing",
+        "lcl_m": 530.9630320330747,
+        "lfc_m": 788.6104043701686,
+        "el_m": 2805.123167238036,
+        "dcape_jkg": 44.20111280200469,
+        "shear_0_1km_kt": 1.1899503033832588,
+        "shear_0_3km_kt": 9.633647156606878,
+        "shear_0_6km_kt": 69.71674121333199,
+        "shear_0_6km_ms": 35.865390210099164,
+        "wind_0_1km_kt": 12.852598999162247,
+        "wind_0_3km_kt": 9.993832538663845,
+        "mean_rh_0_2km_pct": 81.05432999108588,
+        "mean_wind_0_2km_ms": 6.167284569632921,
+        "lapse_rate_0_3km_c_km": 7.927471661921753,
+        "lapse_rate_0_7_5km_c_km": 6.815421976475056,
+        "thetae_delta_0_2km_k": -2.532351594624288,
+        "wet_bulb_0_3km_c": -9.54656621599474,
+        "wetbulb_2m_c": 2.012600255406767,
+        "freezing_level_m": 373.1684102826714,
+        "moisture_factor": 1.4036219994057253,
+        "instability_factor": 1.633087898656072,
+        "wind_factor": 0.6852538410703245,
+        "snow_temperature_pass": false
+      },
+      "environment_readiness": {
+        "ready": true,
+        "source": "RAP",
+        "status": "complete",
+        "source_valid_time_utc": "2026-12-26T09:00:00Z",
+        "age_minutes": 74.21,
+        "max_age_minutes": 180.0,
+        "required_fields": [
+          "cape_jkg",
+          "pwat_mm",
+          "temperature_2m_k",
+          "dewpoint_2m_k",
+          "rh_2m_pct",
+          "u10_ms",
+          "v10_ms"
+        ],
+        "missing_fields": [],
+        "reasons": []
+      },
+      "environment_confidence": "fresh",
+      "feature_coverage": {
+        "15": {
+          "predictors": 72,
+          "available": 72,
+          "fraction": 1.0,
+          "missing": []
+        },
+        "30": {
+          "predictors": 72,
+          "available": 72,
+          "fraction": 1.0,
+          "missing": []
+        },
+        "45": {
+          "predictors": 72,
+          "available": 72,
+          "fraction": 1.0,
+          "missing": []
+        },
+        "60": {
+          "predictors": 72,
+          "available": 72,
+          "fraction": 1.0,
+          "missing": []
+        }
+      },
+      "research_probabilities": {
+        "15": 0.06658573450066008,
+        "30": 0.06658573450066008,
+        "45": 0.06658573450066008,
+        "60": 0.06658573450066008
+      },
+      "score_errors": {},
+      "national_pretraining": {
+        "15m": {
+          "status": "not_available"
+        },
+        "30m": {
+          "status": "not_available"
+        },
+        "45m": {
+          "status": "not_available"
+        },
+        "60m": {
+          "status": "not_available"
+        }
+      },
+      "score_policy": {
+        "minimum_feature_coverage": 0.8,
+        "limited_data_minimum_feature_coverage": 0.4,
+        "limited_data_shadow_policy": "candidate_only_models_may_score_at_0.40_coverage_for_research_shadow_only",
+        "max_environment_age_minutes": 180.0,
+        "fresh_environment_target_minutes": 90,
+        "requires_complete_environment": "per_horizon",
+        "environment_requirement": "bootstrap_radar_object_model_does_not_use_environment_predictors",
+        "stale_but_usable_policy": "complete_RAP_environment_up_to_180m_is_scored_with_degraded_freshness"
+      },
+      "coverage_policy": {
+        "15": {
+          "minimum_fraction": 0.4,
+          "mode": "limited_data_shadow"
+        },
+        "30": {
+          "minimum_fraction": 0.4,
+          "mode": "limited_data_shadow"
+        },
+        "45": {
+          "minimum_fraction": 0.4,
+          "mode": "limited_data_shadow"
+        },
+        "60": {
+          "minimum_fraction": 0.4,
+          "mode": "limited_data_shadow"
+        }
+      },
+      "environment_requirement": {
+        "15": "not_used_by_model",
+        "30": "not_used_by_model",
+        "45": "not_used_by_model",
+        "60": "not_used_by_model"
+      },
+      "coverage_class": {
+        "15": "evolution_enhanced",
+        "30": "evolution_enhanced",
+        "45": "evolution_enhanced",
+        "60": "evolution_enhanced"
+      },
+      "research_probabilities_raw": {
+        "15": 0.09102641933416465,
+        "30": 0.06465870099379685,
+        "45": 0.05942155584027247,
+        "60": 0.051236261834406355
+      },
+      "research_interval_probabilities": {
+        "15": 0.06658573450066008,
+        "30": 0.0,
+        "45": 0.0,
+        "60": 0.0
+      },
+      "probability_projection": "isotonic_non_decreasing_horizon"
+    }
+  ]
+}
